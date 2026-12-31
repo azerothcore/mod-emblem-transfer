@@ -1,5 +1,6 @@
 #include "Chat.h"
 #include "Configuration/Config.h"
+#include "DatabaseEnv.h"
 #include "GossipDef.h"
 #include "Language.h"
 #include "Player.h"
